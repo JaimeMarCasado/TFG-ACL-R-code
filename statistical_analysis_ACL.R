@@ -136,10 +136,8 @@ mw_coronal_HL <- wilcox.test(coronal ~ tecnica, data = data_HL, exact = FALSE)
 mw_coronal_HL
 # Bonferroni threshold: p < 0.0042
 
-############################################################
-# BLOCK 4 — SPEARMAN CORRELATIONS
-############################################################
 
+# BLOCK 4 — SPEARMAN CORRELATIONS
 cor_edad_sagital <- cor.test(data$edad, data$sagital, method = "spearman", exact = FALSE)
 cor_edad_sagital
 # Bonferroni threshold: p < 0.0042
